@@ -1,0 +1,60 @@
+{
+  "base": "/interview",
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/create",
+      "lambda": "create_org"
+    },
+    {
+      "method": "POST",
+      "path": "/process",
+      "lambda": "process_docs"
+    },
+    {
+      "method": "POST",
+      "path": "/company-profile",
+      "lambda": "generate_company_profile"
+    },
+    {
+      "method": "POST",
+      "path": "/packet",
+      "lambda": "generate_packet"
+    },
+    {
+      "method": "POST",
+      "path": "/brief",
+      "lambda": "generate_brief"
+    },
+    {
+      "method": "POST",
+      "path": "/interviewee",
+      "lambda": "submit_interviewee"
+    },
+    {
+      "method": "POST",
+      "path": "/live",
+      "lambda": "live_summarize"
+    },
+    {
+      "method": "POST",
+      "path": "/close",
+      "lambda": "close_interview"
+    }
+  ],
+  "cors": {
+    "allowOrigins": [
+      "*"
+    ],
+    "allowMethods": [
+      "GET",
+      "POST",
+      "OPTIONS"
+    ],
+    "allowHeaders": [
+      "content-type",
+      "x-api-key",
+      "authorization"
+    ]
+  }
+}
